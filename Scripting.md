@@ -128,7 +128,7 @@ Obtain a part of a clip
 
 - `clip`: clip to extract a part from **[required]**
 - `start`: timestamp indicating start of the subclip **[required]**
-- `end`: timestamp indicating end of the subclip **[required]**
+- `end`: timestamp indicating end of the subclip (if not specified, end of clip will be used)
 - `out`: resulting clip, may overwrite input **[required]**
 
 **Timestamps** have the format `hours:minutes:seconds` (e.g. `01:03:05`)
