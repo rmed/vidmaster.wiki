@@ -1,0 +1,1 @@
+A complete and functional example of a video script.
