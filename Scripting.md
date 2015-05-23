@@ -61,7 +61,7 @@ Used to define effects to apply to clips. Available effects are resize, position
 
 - `clip`: clip name to apply the effect to (defined previously) **[required]**
 - `type`: type of effect to apply (resize, position, margin) **[required]**
-- `out`: resulting clip after the effect, may overwrite input if wanted **[required]**
+- `out`: resulting clip after the effect, may overwrite input **[required]**
 
 ---
 
@@ -88,3 +88,25 @@ The `margin` type requires additional parameters:
 - `red`: amount of red for the margin (0 to 255) **[required]**
 - `green`: amount of green for the margin (0 to 255) **[required]**
 - `blue`: amount of blue for the margin (0 to 255) **[required]**
+
+## Mix
+
+Mixing of clips, including audio-video mixing, concatenation and composition
+
+- `type`: type of mix to apply (concatenation, composition, audio) **[required]**
+- `clips`: ordered list of affected clips. In the case of *concatenation*, represents the order of concatenation, while for composition represents the layers of the composition (base layer is leftmost clip)
+- `out`: resulting clip after the mix, may overwrite input **[required]**
+
+---
+
+The `composition` type has two additional parameters:
+
+- `height`: height of the final composition **[required]**
+- `width`: width of the final composition **[required]**
+
+---
+
+The `audio` type has one additional parameter:
+
+- `audio`: audio clip to use for the video **[required]**
+
