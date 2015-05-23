@@ -40,9 +40,13 @@ Used to define source clips (image, video or audio), allows the following parame
 - `type`: type of the clip (video, audio, image) **[required]**
 - `source`: absolute path to the source file **[required]**
 
+***
+
 The `video` type has an additional parameter available:
 
 - `hasaudio`: whether the clip has audio or not
+
+***
 
 The `image` type has two additional parameters available:
 
@@ -59,7 +63,7 @@ Used to define effects to apply to clips. Available effects are resize, position
 - `type`: type of effect to apply (resize, position, margin) **[required]**
 - `out`: resulting clip after the effect, may overwrite input if wanted **[required]**
 
-***
+---
 
 The `resize` type requires two additional parameters:
 
