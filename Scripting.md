@@ -50,3 +50,31 @@ The `image` type has two additional parameters available:
 - `duration_from`: obtain a duration from an already defined video clip
 
 Either of these should be present. Priority is given to `duration` if both are present.
+
+## Effect
+
+Used to define effects to apply to clips. Available effects are resize, position and margin.
+
+- `clip`: clip name to apply the effect to (defined previously) **[required]**
+- `type`: type of effect to apply (resize, position, margin) **[required]**
+- `out`: resulting clip after the effect, may overwrite input if wanted **[required]**
+
+The `resize` type requires two additional parameters:
+
+- `height`: new height for the clip **[required]**
+- `width`: new width for the clip **[required]**
+
+The `position` type requires two additional parameters:
+
+- `x`: new X position for the clip **[required]**
+- `y`: new Y position for the clip **[required]**
+
+Position (x=0, y=0) is equal to the top-left corner.
+
+The `margin` type requires additional parameters:
+
+- `size`: size of the margin in pixels **[required]**
+- `opacity`: opacity of the margin (0 to 1) **[required]**
+- `red`: amount of red for the margin (0 to 255) **[required]**
+- `green`: amount of green for the margin (0 to 255) **[required]**
+- `blue`: amount of blue for the margin (0 to 255) **[required]**
