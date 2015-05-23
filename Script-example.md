@@ -12,7 +12,7 @@ hasaudio = 0
 #do define
 name = speaker
 type = video
-source = /home/rafa/Videos/gultalks/abril_15/android/android_wear.mp4
+source = /home/rafa/Videos/gultalks/abril_15/android/android_wear_speaker.mp4
 hasaudio = 0
 #end
 
