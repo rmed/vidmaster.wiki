@@ -40,13 +40,13 @@ Used to define source clips (image, video or audio), allows the following parame
 - `type`: type of the clip (video, audio, image) **[required]**
 - `source`: absolute path to the source file **[required]**
 
-***
+---
 
 The `video` type has an additional parameter available:
 
 - `hasaudio`: whether the clip has audio or not
 
-***
+---
 
 The `image` type has two additional parameters available:
 
@@ -70,12 +70,16 @@ The `resize` type requires two additional parameters:
 - `height`: new height for the clip **[required]**
 - `width`: new width for the clip **[required]**
 
+---
+
 The `position` type requires two additional parameters:
 
 - `x`: new X position for the clip **[required]**
 - `y`: new Y position for the clip **[required]**
 
 Position (x=0, y=0) is equal to the top-left corner.
+
+---
 
 The `margin` type requires additional parameters:
 
