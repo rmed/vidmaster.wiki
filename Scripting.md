@@ -59,6 +59,8 @@ Used to define effects to apply to clips. Available effects are resize, position
 - `type`: type of effect to apply (resize, position, margin) **[required]**
 - `out`: resulting clip after the effect, may overwrite input if wanted **[required]**
 
+***
+
 The `resize` type requires two additional parameters:
 
 - `height`: new height for the clip **[required]**
