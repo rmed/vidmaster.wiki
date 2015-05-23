@@ -5,7 +5,7 @@ A complete and functional example of a video script.
 #do define
 name = screen
 type = video
-source = /home/rafa/Videos/gultalks/abril_15/android/test.mp4
+source = /home/rafa/Videos/gultalks/abril_15/android/android_wear_screen.mp4
 hasaudio = 0
 #end
 
