@@ -110,3 +110,25 @@ The `audio` type has one additional parameter:
 
 - `audio`: audio clip to use for the video **[required]**
 
+## Export
+
+Export a video file.
+
+- `clip`: clip to export **[required]**
+- `out`: absolute path for the output file **[required]**
+- `fps`: frames per second value for the video **[required]**
+- `codec`: codec to use for the final video (e.g. libx264) **[required]**
+- `preset`: FFmpeg compression preset: ultrafast, superfast, fast, medium (default), slow, superslow
+- `threads`: number of threads to use for exporting (does not affect frame reading on other clips)
+- `params`: additional parameters for FFmpeg
+
+## Subclip
+
+Obtain a part of a clip
+
+- `clip`: clip to extract a part from **[required]**
+- `start`: timestamp indicating start of the subclip **[required]**
+- `end`: timestamp indicating end of the subclip **[required]**
+- `out`: resulting clip, may overwrite input **[required]**
+
+**Timestamps** have the format `hours:minutes:seconds` (e.g. `01:03:05`)
