@@ -36,17 +36,17 @@ arg2 = val2
 
 Used to define source clips (image, video or audio), allows the following parameters:
 
-- **name**: name to assign to the clip to be used in other operations **[required]**
-- **type**: type of the clip (video, audio, image) **[required]**
-- **source**: absolute path to the source file **[required]**
+- `name`: name to assign to the clip to be used in other operations **[required]**
+- `type`: type of the clip (video, audio, image) **[required]**
+- `source`: absolute path to the source file **[required]**
 
-The **video** type has an additional parameter available:
+The `video` type has an additional parameter available:
 
-- **hasaudio**: whether the clip has audio or not
+- `hasaudio`: whether the clip has audio or not
 
-The **image** type has two additional parameters available:
+The `image` type has two additional parameters available:
 
-- **duration**: duration of the clip in seconds
-- **duration_from**: obtain a duration from an already defined video clip
+- `duration`: duration of the clip in seconds
+- `duration_from`: obtain a duration from an already defined video clip
 
 Either of these should be present. Priority is given to `duration` if both are present.
