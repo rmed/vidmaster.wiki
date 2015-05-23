@@ -8,7 +8,7 @@ Video scripts (usually with extension *.vidscript*) are parsed from top to botto
 #do operation
 arg1 = val1
 arg2 = val2
-
+...
 #end
 ```
 
@@ -25,7 +25,7 @@ The parser will omit every line that is either empty or begins with `//`, so if 
 arg1 = val1
 // Argument 2
 arg2 = val2
-
+...
 #end
 // Finish operation
 ```
