@@ -1,7 +1,7 @@
 A complete and functional example of a video script.
 
 ```
-// Source clip efinitions
+// Source clip definitions
 #do define
 name = screen
 type = video
